@@ -1,3 +1,2 @@
 - 👋 Hi, I’m @Rahulwagadre
 - 👀 I’m interested in learning new things
-- 🌱 Currently learning React.js
